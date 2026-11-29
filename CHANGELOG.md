@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.8
+
+- README corrections from the independent review: the Franco example now says
+  in words that the conversion is literal and not a spelling correction; the
+  tafqeet section no longer claims its wording is "the convention in Egyptian
+  invoices" (it is this code's wording, and the README now says so); "رابط لطيف"
+  is now "رابط مقروء".
+
 ## 0.7.7
 
 - README completed for a reviewer who has never seen the repository: a link to
